@@ -1,0 +1,7 @@
+IRC
+./.vscode
+ircserv
+*.o
+/*.o
+/.vscode
+.env
